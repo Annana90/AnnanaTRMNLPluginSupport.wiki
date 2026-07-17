@@ -46,6 +46,18 @@ Displays real-time bus arrival information for selected stops in A Coruña using
 - [Install on TRMNL](https://trmnl.com/recipes/312018)
 - [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
+---
+
+### Pokémon Team Analizer
+
+Pokémon Team Analyzer displays and analyses a team of up to six Pokémon directly on your TRMNL device.
+
+- [Configuration guide](Pokémon-Team-Analyzer)
+- Installation on TRMNL: Coming soon
+- [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
+
+---
+
 ## Getting support
 
 Before reporting a problem:
