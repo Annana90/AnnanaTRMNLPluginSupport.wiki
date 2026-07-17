@@ -2,7 +2,7 @@
 
 WoW Character Dashboard displays your World of Warcraft Retail character profile and progression directly on your TRMNL device.
 
-The plugin retrieves character information from Raider.IO. You only need to enter your region, realm, and character name. No Battle.net or Raider.IO account connection is required.
+The plugin retrieves character information from [Raider.IO](https://raider.io/). You only need to enter your region, realm, and character name. No Battle.net or Raider.IO account connection is required.
 
 > WoW Character Dashboard is an independent community plugin and is not affiliated with Blizzard Entertainment, World of Warcraft, Raider.IO, or TRMNL.
 
