@@ -42,7 +42,7 @@ Displays your World of Warcraft character profile, including level, race, class,
 
 Displays real-time bus arrival information for selected stops in A Coruña using data from iTranvías.
 
-- Configuration guide: Coming soon
+- [[Configuration guide|ITranvias - Bus A Coruña]]
 - [Install on TRMNL](https://trmnl.com/recipes/312018)
 - [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
