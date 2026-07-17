@@ -32,7 +32,7 @@ Displays information about your Elite Dangerous commander, including your curren
 
 Displays your World of Warcraft character profile, including level, race, class, faction, equipment, item level, and progression information.
 
-- Configuration guide: Coming soon
+- [Configuration guide](WoW-Character-Dashboard)
 - Installation on TRMNL: Coming soon
 - [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
