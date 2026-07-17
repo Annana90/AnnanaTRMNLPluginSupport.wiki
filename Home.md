@@ -8,31 +8,12 @@ Here you can find installation instructions, configuration guides, troubleshooti
 
 ## Plugins
 
-### RetroArchTRMNL
-
-Displays your RetroAchievements profile, game progress, recently played games, completion statistics, and unlocked achievements.
-
-- [Configuration guide](RetroArchTRMNL)
-- Installation on TRMNL: Coming soon
-- [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
-
----
 
 ### EDTRMNL Dashboard
 
 Displays information about your Elite Dangerous commander, including your current location, active ship, ranks, exploration data, and distances to important galactic landmarks.
 
 - [Configuration guide](EDTRMNL)
-- Installation on TRMNL: Coming soon
-- [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
-
----
-
-### WoW Character Dashboard
-
-Displays your World of Warcraft character profile, including level, race, class, faction, equipment, item level, and progression information.
-
-- [Configuration guide](WoW-Character-Dashboard)
 - Installation on TRMNL: Coming soon
 - [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
@@ -53,6 +34,26 @@ Displays real-time bus arrival information for selected stops in A Coruña using
 Pokémon Team Analyzer displays and analyses a team of up to six Pokémon directly on your TRMNL device.
 
 - [Configuration guide](Pokémon-Team-Analyzer)
+- Installation on TRMNL: Coming soon
+- [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
+
+---
+
+### RetroArchTRMNL
+
+Displays your RetroAchievements profile, game progress, recently played games, completion statistics, and unlocked achievements.
+
+- [Configuration guide](RetroArchTRMNL)
+- Installation on TRMNL: Coming soon
+- [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
+
+---
+
+### WoW Character Dashboard
+
+Displays your World of Warcraft character profile, including level, race, class, faction, equipment, item level, and progression information.
+
+- [Configuration guide](WoW-Character-Dashboard)
 - Installation on TRMNL: Coming soon
 - [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
