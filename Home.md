@@ -48,7 +48,7 @@ Displays real-time bus arrival information for selected stops in A Coruña using
 
 ---
 
-### Pokémon Team Analizer
+### Pokémon Team Analyzer
 
 Pokémon Team Analyzer displays and analyses a team of up to six Pokémon directly on your TRMNL device.
 
