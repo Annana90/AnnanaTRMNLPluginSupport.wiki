@@ -40,7 +40,7 @@ Before installing the plugin, you will need:
 - A TRMNL account and compatible device
 - The English names of the Pokémon in your team
 - Optionally, the current level of each Pokémon
-- Optionally, up to four English move names for each Pokémon
+- Up to four English move names for each Pokémon, recommended for complete move and coverage analysis
 
 No Pokémon account, API key, game connection, or save-file access is required.
 
@@ -148,24 +148,37 @@ Leaving the level blank does not prevent the Pokémon from being analysed.
 
 ### Moves
 
-Moves are optional.
+Moves are optional, but they are strongly recommended for a complete offensive coverage analysis.
 
-Enter up to four English move names separated by commas.
+Enter up to four English move names, with one move in each field.
 
 For example:
 
 ```text
-close-combat, flame-wheel, rock-smash, scratch
+Move 1: close-combat
+Move 2: flame-wheel
+Move 3: rock-smash
+Move 4: scratch
 ```
 
-Multiword move names should preferably use hyphens.
+Use hyphens for move names containing multiple words.
+
+Examples:
+
+```text
+close-combat
+flame-wheel
+ice-fang
+magical-leaf
+```
 
 Do not include:
 
 - Translated move names
 - Move types
 - Move descriptions
-- More than four moves
+- More than one move in the same field
+- Multiple moves separated by commas
 - Complete PokéAPI URLs
 
 For each entered move, the plugin checks:
@@ -185,27 +198,17 @@ Game Generation: Generation IV
 
 Pokémon 1: infernape
 Current Level: 42
-Moves: close-combat, flame-wheel, rock-smash, scratch
+Move 1: close-combat
+Move 2: flame-wheel
+Move 3: rock-smash
+Move 4: scratch
 
 Pokémon 2: roselia
 Current Level: 31
-Moves: giga-drain, cut, stun-spore, grass-whistle
-
-Pokémon 3: kirlia
-Current Level: 29
-Moves: draining-kiss, confusion, magical-leaf, heal-pulse
-
-Pokémon 4: luxio
-Current Level: 30
-Moves: tackle, spark, charge, bite
-
-Pokémon 5: gyarados
-Current Level: 32
-Moves: ice-fang, aqua-tail, bite, surf
-
-Pokémon 6: swablu
-Current Level: 28
-Moves: mirror-move, disarming-voice, refresh, take-down
+Move 1: giga-drain
+Move 2: cut
+Move 3: stun-spore
+Move 4: grass-whistle
 ```
 
 ## Understanding the Pokémon cards
