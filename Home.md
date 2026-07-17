@@ -44,7 +44,7 @@ Pokémon Team Analyzer displays and analyses a team of up to six Pokémon direct
 Displays your RetroAchievements profile, game progress, recently played games, completion statistics, and unlocked achievements.
 
 - [Configuration guide](RetroArchTRMNL)
-- Installation on TRMNL: Coming soon
+- [Install on TRMNL](https://trmnl.com/recipes/374801)
 - [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
 ---
