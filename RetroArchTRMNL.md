@@ -10,6 +10,9 @@ RetroArchTRMNL displays your RetroAchievements profile, game progress, and achie
 
 Depending on the selected TRMNL layout, the plugin may display:
 
+- RetroAchievements username
+- Profile avatar
+- RetroAchievements rank
 - Total RetroAchievements points
 - Achievements unlocked
 - Total games beaten
@@ -18,7 +21,6 @@ Depending on the selected TRMNL layout, the plugin may display:
 - Recently played games
 - Achievement progress for each game
 - Game status, such as **Beaten** or **Mastered**
-- RetroAchievements username, avatar, and rank
 
 Compact layouts display fewer games and may focus primarily on completion progress.
 
@@ -61,17 +63,25 @@ More information is available in the [official RetroAchievements API documentati
 
 Enter your RetroAchievements username exactly as it appears on your profile.
 
-Usernames are case-sensitive and should not include your complete profile URL.
+Do not enter:
+
+- Your complete profile URL
+- Your email address
+- Additional spaces before or after the username
 
 ### Web API Key
 
 Enter the Web API Key found in the **Keys** section of your RetroAchievements Control Panel.
 
-This is not your RetroAchievements password or emulator connection key.
+This is not:
+
+- Your RetroAchievements password
+- Your emulator connection key
+- Your profile URL
 
 ### Hide Mastered Games
 
-Enable this option to remove mastered or completed games from the **Completion Progress** list.
+Enable this option to remove mastered games from the **Completion Progress** list.
 
 This is useful when you want the plugin to focus on games that still have achievements left to unlock.
 
@@ -105,13 +115,15 @@ The Half Vertical layout focuses on profile statistics and completion progress.
 
 The Quadrant layout shows a compact summary with the most relevant statistics and a limited number of games.
 
-The exact number of visible games can vary depending on the TRMNL device and screen size.
+The exact number of visible games may vary depending on the TRMNL device and screen size.
 
 ## Data updates
 
-RetroArchTRMNL retrieves data directly from the official RetroAchievements API whenever TRMNL refreshes the plugin.
+RetroArchTRMNL retrieves data from the RetroAchievements API whenever TRMNL refreshes the plugin.
 
 New achievements or game progress may not appear immediately. Run **Force Refresh** in TRMNL after playing to request updated data.
+
+A Force Refresh requests the information again, but temporary delays may still occur if RetroAchievements has not yet processed the latest activity.
 
 ## Troubleshooting
 
@@ -120,43 +132,81 @@ New achievements or game progress may not appear immediately. Run **Force Refres
 Check the following:
 
 1. Confirm that your username is entered correctly.
-2. Confirm that you copied the **Web API Key**, not your password or connection key.
-3. Remove any spaces before or after the username and API key.
-4. Save the plugin configuration again.
-5. Run **Force Refresh** in TRMNL.
-6. Check whether RetroAchievements is temporarily unavailable.
+2. Confirm that you copied the **Web API Key**.
+3. Make sure you did not enter your password or emulator connection key.
+4. Remove spaces before or after the username and API key.
+5. Save the plugin configuration again.
+6. Run **Force Refresh** in TRMNL.
+7. Check whether RetroAchievements is temporarily unavailable.
 
 ### No games match the current filters
 
-Disable **Hide Mastered Games**, **Hide Beaten Games**, or both, then save the configuration and run **Force Refresh**.
+Disable **Hide Mastered Games**, **Hide Beaten Games**, or both.
+
+Save the configuration and run **Force Refresh** again.
 
 ### My latest achievement is missing
 
-RetroAchievements or TRMNL may still be displaying cached data. Wait for the next refresh or use **Force Refresh**.
+RetroAchievements or TRMNL may still be displaying cached or previously processed data.
+
+Wait briefly and use **Force Refresh** again.
+
+### My recently played games are outdated
+
+Check whether your latest activity appears correctly on your RetroAchievements profile.
+
+If the profile is also outdated, the information has not yet been processed by RetroAchievements.
 
 ### My statistics look incomplete
 
-For accounts with a large game history, the RetroAchievements API may return a limited selection of completion records. When this happens, the plugin indicates that the displayed statistics are based on the latest available games.
+The information displayed depends on the data returned by the RetroAchievements API.
+
+Accounts with a large game history may have only a limited selection of completion records available in a single response. When this happens, some statistics may be based on the latest available games.
 
 ### Images are missing
 
-Game artwork and profile images are loaded from RetroAchievements. Temporary image-loading problems may resolve automatically during a later TRMNL refresh.
+Game artwork and profile images are loaded from RetroAchievements.
+
+Temporary image-loading problems may resolve automatically during a later TRMNL refresh.
+
+### The plugin stopped working after previously working
+
+RetroAchievements may be temporarily unavailable or rate-limited.
+
+Wait briefly and run **Force Refresh** again.
 
 ## Privacy and security
 
-Never include any of the following in a public Issue:
+Never include any of the following in a public GitHub Issue:
 
-- Web API Keys
+- RetroAchievements Web API Keys
 - Passwords
-- TRMNL webhook URLs
 - Authentication tokens
+- TRMNL webhook URLs
 - Screenshots containing private credentials
 
-If you accidentally publish your Web API Key, reset it from your RetroAchievements Control Panel and update the plugin configuration with the new key.
+If you accidentally publish your Web API Key:
+
+1. Remove it from the public message or screenshot.
+2. Reset or regenerate it from your RetroAchievements Control Panel.
+3. Update the plugin configuration in TRMNL.
+4. Run **Force Refresh**.
+
+## Data source and attribution
+
+Profile, game, progress, and achievement information is provided by [RetroAchievements](https://retroachievements.org/).
+
+The availability, accuracy, and update frequency of the information depend on the RetroAchievements service and API.
 
 ## Support
 
-Before reporting a problem, try saving the plugin configuration again and running **Force Refresh**.
+Before reporting a problem:
+
+1. Confirm that the username is correct.
+2. Confirm that you are using the Web API Key.
+3. Save the plugin configuration again.
+4. Run **Force Refresh**.
+5. Remove all private credentials from screenshots.
 
 [Report a RetroArchTRMNL issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
@@ -165,7 +215,8 @@ When reporting an issue, include:
 - Your TRMNL device
 - The selected layout
 - A description of the problem
-- A screenshot, after removing all private information
-- Whether the issue also appears after using Force Refresh
+- The steps needed to reproduce it
+- A screenshot with all private information removed
+- Whether the issue continues after using Force Refresh
 
-Do not include your Web API Key.
+Do not include your RetroAchievements Web API Key.
