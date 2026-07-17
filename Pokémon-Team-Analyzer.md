@@ -563,8 +563,9 @@ Check that:
 1. The move is written in English.
 2. Multiword names use hyphens.
 3. The spelling is correct.
-4. Moves are separated by commas.
-5. No more than four moves were entered.
+4. Each move is entered in a separate field.
+5. Only one move has been entered in each field.
+6. No more than four moves were entered.
 
 ### Move marked as `LATER GEN`
 
