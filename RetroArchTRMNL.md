@@ -35,7 +35,7 @@ Before installing the plugin, you will need:
 
 ## Installation
 
-1. Open the RetroArchTRMNL plugin page on TRMNL.
+1. Open the [RetroArchTRMNL plugin page on TRMNL](https://trmnl.com/recipes/374801).
 2. Click **Add to TRMNL**.
 3. Enter your RetroAchievements username.
 4. Enter your RetroAchievements Web API Key.
