@@ -22,7 +22,7 @@ Displays your RetroAchievements profile, game progress, recently played games, c
 
 Displays information about your Elite Dangerous commander, including your current location, active ship, ranks, exploration data, and distances to important galactic landmarks.
 
-- Configuration guide: Coming soon
+- [Configuration guide](EDTRMNL)
 - Installation on TRMNL: Coming soon
 - [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
