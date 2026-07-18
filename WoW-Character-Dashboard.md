@@ -58,7 +58,7 @@ Make sure the selected region matches the region where your character is located
 
 ## Installation
 
-1. Open the WoW Character Dashboard plugin page on TRMNL.
+1. Open the [WoW Character Dashboard plugin page on TRMNL](https://trmnl.com/recipes/377601).
 2. Click **Add to TRMNL**.
 3. Select your World of Warcraft region.
 4. Enter your realm.
