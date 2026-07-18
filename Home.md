@@ -14,7 +14,7 @@ Here you can find installation instructions, configuration guides, troubleshooti
 Displays information about your Elite Dangerous commander, including your current location, active ship, ranks, exploration data, and distances to important galactic landmarks.
 
 - [Configuration guide](EDTRMNL)
-- Installation on TRMNL: Coming soon
+- [Install on TRMNL](https://trmnl.com/recipes/377601)
 - [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
 ---
