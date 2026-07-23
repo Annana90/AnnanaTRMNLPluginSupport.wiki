@@ -14,7 +14,7 @@ Here you can find installation instructions, configuration guides, troubleshooti
 Displays information about your Elite Dangerous commander, including your current location, active ship, ranks, exploration data, and distances to important galactic landmarks.
 
 - [Configuration guide](EDTRMNL)
-- [Install on TRMNL]()
+- [Install on TRMNL](https://trmnl.com/recipes/375783)
 - [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
 ---
@@ -34,8 +34,7 @@ Displays real-time bus arrival information for selected stops in A Coruña using
 Pokémon Team Analyzer displays and analyses a team of up to six Pokémon directly on your TRMNL device.
 
 - [Configuration guide](Pokémon-Team-Analyzer)
-
-- Installation on TRMNL: Coming soon
+- [Install on TRMNL](https://trmnl.com/recipes/380711)
 - [Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
 
 ---
