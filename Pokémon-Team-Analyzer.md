@@ -46,7 +46,7 @@ No Pokémon account, API key, game connection, or save-file access is required.
 
 ## Installation
 
-1. Open the Pokémon Team Analyzer plugin page on TRMNL.
+1. Open the [Pokémon Team Analyzer plugin page on TRMNL](https://trmnl.com/recipes/380711).
 2. Click **Add to TRMNL**.
 3. Select the game generation whose rules should be used.
 4. Enter at least one Pokémon.
