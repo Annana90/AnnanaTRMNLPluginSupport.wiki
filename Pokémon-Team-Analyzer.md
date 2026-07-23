@@ -56,8 +56,6 @@ No Pokémon account, API key, game connection, or save-file access is required.
 8. Save the plugin.
 9. Run **Force Refresh** from TRMNL.
 
-The public installation link will be added here once the plugin is published.
-
 ## Configuration fields
 
 ### Game Generation
