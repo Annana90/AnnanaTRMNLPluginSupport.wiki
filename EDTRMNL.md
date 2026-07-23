@@ -73,8 +73,6 @@ Before configuring the plugin, you will need:
 7. Save the plugin.
 8. Run **Force Refresh** from TRMNL.
 
-The public installation link will be added here once the plugin is published.
-
 ## Configuration fields
 
 ### Commander Name
