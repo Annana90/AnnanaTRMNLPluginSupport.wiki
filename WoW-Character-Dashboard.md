@@ -66,8 +66,6 @@ Make sure the selected region matches the region where your character is located
 6. Save the plugin.
 7. Run **Force Refresh** from TRMNL.
 
-The public installation link will be added here once the plugin is published.
-
 ## Configuration fields
 
 ### Region
