@@ -64,7 +64,7 @@ Before configuring the plugin, you will need:
 
 ## Installation
 
-1. Open the EDTRMNL Dashboard plugin page on TRMNL.
+1. Open the [EDTRMNL Dashboard plugin page on TRMNL](https://trmnl.com/recipes/375783).
 2. Click **Add to TRMNL**.
 3. Enter your exact commander name.
 4. Enter your Inara API key.
