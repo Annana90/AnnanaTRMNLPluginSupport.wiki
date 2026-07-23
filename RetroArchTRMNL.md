@@ -43,8 +43,6 @@ Before installing the plugin, you will need:
 6. Save the plugin.
 7. Run **Force Refresh** from TRMNL to load your data.
 
-The public installation link will be added here once the plugin is published.
-
 ## Getting your RetroAchievements Web API Key
 
 1. Sign in to [RetroAchievements](https://retroachievements.org/).
