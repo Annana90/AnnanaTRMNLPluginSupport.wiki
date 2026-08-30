@@ -6,7 +6,7 @@ It analyses current prices, discounts, review quality, historical pricing, editi
 
 > GOG Archive Radar is an independent community plugin and is not affiliated with GOG, IsThereAnyDeal, or TRMNL.
 
-![GOG Archive Radar preview](assets/previews/gog-archive-radar.png)
+![GOG Archive Radar preview](https://raw.githubusercontent.com/Annana90/AnnanaTRMNLPluginSupport/main/assets/previews/gog-archive-radar.png)
 
 ## What the plugin displays
 
