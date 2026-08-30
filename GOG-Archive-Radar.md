@@ -1,204 +1,136 @@
 # GOG Archive Radar
 
-GOG Archive Radar finds GOG deals that are genuinely worth your attention and displays them directly on your TRMNL device.
+GOG Archive Radar displays selected GOG deals directly on your TRMNL device.
 
-Instead of simply listing the biggest discounts, the plugin analyses price, discount, reviews, historical pricing, edition type and popularity to highlight different kinds of interesting deals.
+It analyses current prices, discounts, review quality, historical pricing, edition type, and popularity to highlight games worth buying or keeping as part of a DRM-free collection. It can also monitor a public GOG wishlist and display games when they reach your chosen discount threshold.
 
-It can also monitor a public GOG wishlist and surface games when they reach your chosen discount threshold.
+> GOG Archive Radar is an independent community plugin and is not affiliated with GOG, IsThereAnyDeal, or TRMNL.
 
----
+![GOG Archive Radar preview](assets/previews/gog-archive-radar.png)
 
-## What it shows
+## What the plugin displays
 
-GOG Archive Radar can display up to three automatic recommendations:
+Depending on the selected TRMNL layout and the deals currently available, the plugin may display:
+
+- MUST ARCHIVE recommendations
+- RIDICULOUS PRICE recommendations
+- GREAT BUY recommendations
+- WISHLIST HIT deals from your public GOG wishlist
+- Current GOG price
+- Current discount percentage
+- GOG historical low status
+- Near GOG historical low status
+
+Compact layouts may display a reduced selection of this information.
 
 ### MUST ARCHIVE
 
-Games that are especially worth owning and keeping as part of a DRM-free collection.
+MUST ARCHIVE highlights games that are especially worth owning as part of a DRM-free collection.
 
-The selection prioritizes strong reviews and established or relevant games, while also considering the current price, discount, edition and historical pricing.
+The selection considers:
 
-A game does **not** need to be old to qualify. Modern games can also appear as MUST ARCHIVE recommendations.
+- Review quality
+- Current price
+- Current discount
+- GOG historical pricing
+- Complete, GOTY, Ultimate, Definitive, and similar editions
+- Popularity and relevance
+
+Games do not need to be old to qualify. Recent games can also be selected when they meet the required quality and relevance criteria.
 
 ### RIDICULOUS PRICE
 
-Good games currently available at an unusually low final price.
+RIDICULOUS PRICE highlights good games currently available at an unusually low final price.
 
-This category strongly prioritizes price and discount while still requiring a reasonable quality level.
+This category gives additional importance to:
 
-The maximum price can be configured independently.
+- Very low final prices
+- Large discounts
+- Overall game quality
+- Historical pricing
+
+The maximum qualifying price can be configured separately.
 
 ### GREAT BUY
 
-Strong games currently available at a particularly good discount.
+GREAT BUY highlights strong games currently available at a particularly good price.
 
-GREAT BUY requires at least a **40% discount**, or your configured Minimum discount if that value is higher.
+A GREAT BUY must meet the required quality and recommendation score and have at least a **40% discount**, or your configured Minimum discount if that value is higher.
 
----
+### WISHLIST HIT
 
-## Wishlist Hits
+WISHLIST HIT displays games from your public GOG wishlist when their current discount reaches your configured Wishlist minimum discount.
 
-You can optionally connect a **public GOG wishlist** by entering your GOG username.
+Wishlist hits use their own discount threshold and are not restricted by the Maximum price setting used by the automatic recommendations.
 
-Games from your wishlist are displayed as:
+If several wishlist games qualify at the same time, different games may be displayed between refreshes.
 
-`WISHLIST HIT`
+If a game is already displayed as MUST ARCHIVE, RIDICULOUS PRICE, or GREAT BUY, it is not duplicated as a separate wishlist card.
 
-when their current GOG discount reaches your configured Wishlist minimum discount.
+## How the data is updated
 
-Wishlist hits:
+GOG Archive Radar does not require you to provide an IsThereAnyDeal API key.
 
-- use their own discount threshold
-- ignore the Maximum price setting used by automatic recommendations
-- can rotate between refreshes when several games qualify
-- are never duplicated if the same game is already shown as an automatic recommendation
+Deal information follows this process:
 
-For wishlist integration to work, your GOG wishlist must be visible publicly.
+1. The plugin backend retrieves current GOG deal information through the IsThereAnyDeal API.
+2. Game metadata, reviews, historical pricing, and popularity signals are analysed.
+3. Automatic recommendations are selected according to your configured filters.
+4. If a GOG username is configured, the plugin retrieves the user's public GOG wishlist.
+5. Wishlist games that meet the configured discount threshold are added as WISHLIST HIT candidates.
+6. TRMNL displays the resulting snapshot during its next refresh.
 
----
+Automatic recommendations are intentionally more stable than wishlist results.
 
-## Price history
+A selected MUST ARCHIVE, RIDICULOUS PRICE, or GREAT BUY normally remains stable during the same day. Recently displayed automatic recommendations also enter a cooldown before being selected again.
 
-When enough space is available, the plugin may show additional information below the current price.
+A significant improvement in the deal, such as a substantial price drop, larger discount, or reaching a new historical low, may allow a game to return sooner.
 
-### GOG historical low
+Wishlist hits may rotate between refreshes when several games qualify.
 
-The current price matches the historical minimum recorded for GOG.
+## Requirements
 
-### Near GOG historical low
+To use the plugin you will need:
 
-The current price is within approximately **10% of the historical GOG minimum**.
+- A TRMNL account and compatible device
+- A configured country and time zone
+- A public GOG wishlist if you want to use wishlist integration
 
-If neither label appears, the current deal is further away from its historical low.
+You do **not** need:
 
----
+- A GOG password
+- A GOG API key
+- An IsThereAnyDeal API key
 
-## Settings
+The GOG username field is optional. The automatic radar works without wishlist integration.
+
+## Installation
+
+1. Open the [GOG Archive Radar plugin page on TRMNL](https://trmnl.com/recipes/RECIPE_ID).
+2. Click **Add to TRMNL**.
+3. Select your country and time zone.
+4. Configure the automatic radar filters.
+5. Optionally, enter your GOG username.
+6. If using wishlist integration, make sure your GOG wishlist is public.
+7. Configure the Wishlist minimum discount.
+8. Save the plugin.
+9. Run **Force Refresh** from TRMNL.
+
+## Configuration fields
 
 ### Maximum price
 
-Maximum final price for automatic MUST ARCHIVE, RIDICULOUS PRICE and GREAT BUY recommendations.
+Sets the maximum final price for automatic recommendations.
+
+This applies to:
+
+- MUST ARCHIVE
+- RIDICULOUS PRICE
+- GREAT BUY
 
 Wishlist hits ignore this limit.
 
-**Default:** `10`
+For example:
 
----
-
-### Minimum discount
-
-Minimum discount required for automatic radar recommendations.
-
-Some categories have their own higher minimum:
-
-- GREAT BUY: at least **40%**
-- RIDICULOUS PRICE: at least **50%**
-
-If your Minimum discount setting is higher, your configured value takes priority.
-
-Wishlist hits use a separate threshold.
-
-**Default:** `35%`
-
----
-
-### Minimum recommendation score
-
-Controls how selective the automatic recommendations are.
-
-The internal score considers factors such as:
-
-- review quality
-- current discount
-- final price
-- proximity to the GOG historical low
-- special or complete editions
-- popularity and relevance
-
-Higher values make the radar more selective and may cause some automatic categories to remain empty when no suitable deal is available.
-
-**Default:** `70`
-
----
-
-### Ridiculous Price threshold
-
-Maximum final price a game can have to qualify for RIDICULOUS PRICE.
-
-Games must also meet the required discount and quality criteria.
-
-**Default:** `5`
-
----
-
-### GOG username
-
-Your GOG username, used to load your public wishlist.
-
-Leave this field empty if you do not want wishlist integration.
-
----
-
-### Wishlist minimum discount
-
-Minimum discount required before a game from your public GOG wishlist becomes a WISHLIST HIT.
-
-This setting is independent from the automatic radar filters.
-
----
-
-## Recommendation rotation
-
-Automatic radar recommendations are designed to remain relatively stable instead of changing every refresh.
-
-A recommendation normally stays selected during the same day and recently shown games enter a cooldown before being selected again.
-
-A significant improvement in the deal — such as a substantial price drop, a larger discount or reaching a new historical low — can allow a game to return sooner.
-
-Wishlist hits behave differently and may rotate between refreshes so that, when several wishlist games qualify, different games can be shown over time.
-
----
-
-## TRMNL layouts
-
-GOG Archive Radar supports the standard TRMNL layouts as well as TRMNL X.
-
-- **Full:** up to 8 games
-- **Half Horizontal:** up to 4 games in one row
-- **Half Vertical:** up to 4 games in a 2×2 grid
-- **Quadrant:** MUST ARCHIVE + one WISHLIST HIT
-
-Layouts automatically adapt their image and text sizes for TRMNL X.
-
----
-
-## Data sources
-
-Current prices and GOG deal information are combined with data provided by the [IsThereAnyDeal API](https://isthereanydeal.com/).
-
-IsThereAnyDeal data is used for information such as:
-
-- current discounts
-- historical prices
-- review scores
-- game metadata and popularity signals
-
-GOG Archive Radar is an independent community plugin and is not affiliated with GOG or IsThereAnyDeal.
-
----
-
-## Support
-
-Found a bug, a game that looks incorrectly categorized, or a wishlist title that is not being detected?
-
-[Report an issue](https://github.com/Annana90/AnnanaTRMNLPluginSupport/issues/new?template=bug_report.yml)
-
-When reporting a problem, please include as much information as possible, such as the affected game, your relevant plugin settings and a screenshot if applicable.
-
----
-
-## Install
-
-GOG Archive Radar is available as a public TRMNL Recipe.
-
-[Install on TRMNL](https://trmnl.com/recipes/RECIPE_ID)
+```text
+10
