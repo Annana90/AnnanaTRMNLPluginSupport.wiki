@@ -107,7 +107,7 @@ The GOG username field is optional. The automatic radar works without wishlist i
 
 ## Installation
 
-1. Open the [GOG Archive Radar plugin page on TRMNL](https://trmnl.com/recipes/RECIPE_ID).
+1. Open the [GOG Archive Radar plugin page on TRMNL](https://trmnl.com/recipes/gog-archive-radar-461854).
 2. Click **Add to TRMNL**.
 3. Select your country and time zone.
 4. Configure the automatic radar filters.
