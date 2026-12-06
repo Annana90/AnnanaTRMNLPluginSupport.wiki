@@ -79,7 +79,7 @@ Authentication is handled directly through Steam.
 
 ## Installation
 
-1. Open the [Steam Backlog plugin page on TRMNL](https://trmnl.com/recipes/RECIPE_ID).
+1. Open the [Steam Backlog plugin page on TRMNL](https://trmnl.com/recipes/steam-backlog-464913).
 2. Click **Add to TRMNL**.
 3. Find the **Steam Connection Token** field.
 4. Click **Connect with Steam**.
